@@ -1,0 +1,24 @@
+{
+  "name": "@uprofile/monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Universal identity, memory, trust, and permission infrastructure for AI agents",
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm --recursive run dev",
+    "build": "pnpm --recursive run build",
+    "test": "pnpm --recursive run test",
+    "lint": "pnpm --recursive run lint",
+    "clean": "pnpm --recursive run clean && rm -rf node_modules",
+    "format": "prettier --write .",
+    "type-check": "pnpm --recursive run type-check"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}

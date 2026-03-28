@@ -1,0 +1,29 @@
+{
+  "name": "@uprofile/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "uprofile": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest",
+    "lint": "eslint src",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@uprofile/client": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^3.12.0",
+    "vitest": "^0.34.0",
+    "eslint": "^8.42.0"
+  }
+}
